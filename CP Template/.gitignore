@@ -1,0 +1,14 @@
+# Compiled programs and build directories
+.build/
+*.exe
+*.class
+*.o
+*.obj
+*.out
+
+# Generated program output
+**/output.txt
+
+# Operating-system files
+.DS_Store
+Thumbs.db

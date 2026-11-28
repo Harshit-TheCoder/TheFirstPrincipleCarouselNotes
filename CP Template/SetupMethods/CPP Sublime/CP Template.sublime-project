@@ -1,0 +1,21 @@
+{
+    "folders": [
+        {
+            "path": "../.."
+        }
+    ],
+    "build_systems": [
+        {
+            "name": "Run C++ (input.txt to output.txt)",
+            "working_dir": "$file_path",
+            "selector": "source.c++",
+            "file_regex": "^(..[^:]*):([0-9]+):([0-9]+): (.*)$",
+            "linux": {
+                "shell_cmd": "mkdir -p \"$file_path/.build\" && g++ -std=c++23 -O2 -pipe -Wall -Wextra \"$file\" -o \"$file_path/.build/cp_program\" && \"$file_path/.build/cp_program\" < \"$file_path/input.txt\" > \"$file_path/output.txt\""
+            },
+            "osx": {
+                "shell_cmd": "mkdir -p \"$file_path/.build\" && clang++ -std=c++23 -O2 -pipe -Wall -Wextra \"$file\" -o \"$file_path/.build/cp_program\" && \"$file_path/.build/cp_program\" < \"$file_path/input.txt\" > \"$file_path/output.txt\""
+            }
+        }
+    ]
+}

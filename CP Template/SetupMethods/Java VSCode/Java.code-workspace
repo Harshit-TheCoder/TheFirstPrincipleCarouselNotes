@@ -1,0 +1,23 @@
+{
+    "folders": [
+        {
+            "path": "../.."
+        }
+    ],
+    "settings": {
+        "code-runner.executorMap": {
+            "cpp": "echo Use Sublime Text for C++.",
+            "java": "java"
+        },
+        "code-runner.runInTerminal": true,
+        "code-runner.saveFileBeforeRun": true,
+        "code-runner.ignoreSelection": true,
+        "code-runner.fileDirectoryAsCwd": true,
+        "code-runner.showRunIconInEditorTitleMenu": true
+    },
+    "extensions": {
+        "recommendations": [
+            "formulahendry.code-runner"
+        ]
+    }
+}
